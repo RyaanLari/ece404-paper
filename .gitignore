@@ -1,0 +1,24 @@
+# Local environments, build products and generated results
+.venv/
+__pycache__/
+*.py[cod]
+.lake/
+.DS_Store
+/verification/width
+/verification/width.exe
+/verification/middle-*.txt
+/verification/obtained.txt
+/sweep.csv
+
+# Keep the published PDF and ignore drafts, editor exports and build files
+/paper/
+*.tex
+*.bib
+*.pdf
+!/ECE404_Paper_Review.pdf
+*.zip
+*.aux
+*.log
+*.out
+*.bbl
+*.blg

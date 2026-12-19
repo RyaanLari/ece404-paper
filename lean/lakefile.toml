@@ -1,0 +1,8 @@
+name = "ece404"
+version = "1.0.0"
+defaultTargets = ["ECE404"]
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "ECE404"
